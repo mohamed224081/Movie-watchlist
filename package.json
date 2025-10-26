@@ -1,0 +1,30 @@
+{
+  "name": "movie-watchlist-app",
+  "version": "1.0.0",
+  "description": "A full-stack MERN application for tracking personal movie watchlists",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "start": "echo Please run 'npm run start-backend' and 'npm run start-frontend' in separate terminals",
+    "start-backend": "cd backend && node server.js",
+    "start-frontend": "cd frontend && npm start",
+    "dev-backend": "cd backend && npm run dev",
+    "build-frontend": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "mern",
+    "movie",
+    "watchlist",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "omdb"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/movie-watchlist-app.git"
+  }
+}
